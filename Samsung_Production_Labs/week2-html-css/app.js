@@ -1,0 +1,1 @@
+document.querySelector('#interest-form').addEventListener('submit', event => { event.preventDefault(); const name = document.querySelector('#full-name').value.trim(); document.querySelector('#form-message').textContent = `Thank you, ${name}. Your interest has been recorded in this demo.`; event.target.reset(); });

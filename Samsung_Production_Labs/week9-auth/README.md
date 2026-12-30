@@ -1,0 +1,2 @@
+# Week 9 — Authentication and security
+The auth module below can be mounted in the Week 5 API. It provides registration and login with bcrypt password hashing and JWTs. Mutating routes should use `requireAuth`. The React UI in Week 8 currently demonstrates public event browsing and CRUD; connect its create/delete requests to token handling after mounting the auth router. Never store plain-text passwords. The XSS exercise is documented in `security-exercise.md`.

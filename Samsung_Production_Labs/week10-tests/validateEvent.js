@@ -1,0 +1,1 @@
+function validateEvent(event){if(!event||typeof event.title!=='string'||event.title.trim().length<3)return{valid:false,error:'Title must contain at least 3 characters'};if(event.date&&Number.isNaN(Date.parse(event.date)))return{valid:false,error:'Date must be valid'};return{valid:true,error:null}}module.exports={validateEvent};
